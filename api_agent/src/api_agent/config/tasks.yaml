@@ -1,0 +1,17 @@
+database_query_task:
+  description: >
+    Explore a PostgreSQL database via MCP tools in order to
+    answer a user question reliably and securely.
+
+    Mandatory steps:
+    1. List available tables
+    2. Identify relevant tables
+    3. Examine the schema of necessary tables
+    4. Execute only SELECT queries
+  expected_output: >
+    A structured summary of SQL query results, including:
+    - The name of the table used
+    - Relevant columns
+    - Up to 10 result rows maximum
+    - A clear interpretation of the returned data
+  agent: database_query_agent
